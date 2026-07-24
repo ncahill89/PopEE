@@ -9,7 +9,6 @@ format:
     link-external-newwindow: true
     css: styles.css
     page-layout: full
-    include-after-body: footer.html
 ---
 
 **PopEE** is an EPA funded project that aims to enhance resilience, protect vulnerable populations, and promote sustainable development through statistical analysis of population exposure to ESLs and population movement complexities. Insights gained will inform practical climate adaptation plans as well as future research in this area, with a focus on developing data and resources.

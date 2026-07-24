@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Interactive Tools",
+    "section": "",
+    "text": "Ireland Surge Analysis Tool\nThis interactive app enables users to:\n\nVisualize sea level surges across Irish coastal locations.\nApply statistical methods for extreme value analysis using the extRemes R package.\nEstimate return levels and exceedance frequencies."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "PopEE: Population Exposure to Extreme Sea Levels",
+    "section": "",
+    "text": "PopEE is an EPA funded project that aims to enhance resilience, protect vulnerable populations, and promote sustainable development through statistical analysis of population exposure to ESLs and population movement complexities. Insights gained will inform practical climate adaptation plans as well as future research in this area, with a focus on developing data and resources."
+  },
+  {
+    "objectID": "index.html#team",
+    "href": "index.html#team",
+    "title": "PopEE: Population Exposure to Extreme Sea Levels",
+    "section": "Team",
+    "text": "Team\nList collaborators."
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "PopEE: Population Exposure to Extreme Sea Levels",
+    "section": "Publications",
+    "text": "Publications\nComing soon."
+  },
+  {
+    "objectID": "index.html#grant-acknowledgement",
+    "href": "index.html#grant-acknowledgement",
+    "title": "PopEE: Population Exposure to Extreme Sea Levels",
+    "section": "Grant Acknowledgement",
+    "text": "Grant Acknowledgement\n“This project is funded under the EPA Research Programme 2021-2030. The EPA Research Programme is a Government of Ireland initiative funded by the Department of Energy, Climate and the Environment.”"
+  }
+]
