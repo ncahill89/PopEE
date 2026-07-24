@@ -1,0 +1,33 @@
+---
+title: "Communication and Engagment"
+---
+
+PopEE researchers actively engage with the scientific community through conference presentations, workshops, and knowledge exchange activities. These events provide opportunities to share project developments, receive feedback, and build collaborations.
+
+------------------------------------------------------------------------
+
+## 9th Irish Annual Sea Level Meeting
+
+![](images/SLM2026.jpg){fig-align="center" width="80%"}
+
+The PopEE team participated in the **9th Irish Annual Sea Level Meeting**, bringing together researchers and practitioners working on coastal processes, sea-level change, and climate adaptation.
+
+The meeting provided an opportunity to discuss our approaches for improving understanding of extreme sea levels and their implications for vulnerable coastal communities in Ireland.
+
+------------------------------------------------------------------------
+
+## Conference of Applied Statistics Ireland
+
+::: columns
+::: {.column width="40%"}
+![](images/sumayya_casi.jpg){fig-align="center"}
+:::
+
+::: {.column width="50%"}
+![](images/CASI3.png){fig-align="center"}
+:::
+:::
+
+PopEE researchers presented project methodologies and statistical approaches at the **Conference of Applied Statistics Ireland**, highlighting the role of advanced population modelling techniques in understanding climate-related population change.
+
+------------------------------------------------------------------------
