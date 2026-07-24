@@ -17,7 +17,7 @@ Coastal communities are increasingly exposed to the impacts of climate change, i
 
 The project will provide new insights into **population exposure to sea level rise and extremes**.
 
-## Project aims
+## Project Aims and Work Packages
 
 The overall aim of PopEE is to develop improved evidence for decision-making around coastal vulnerability, climate adaptation, and future population change.
 
@@ -27,7 +27,7 @@ PopEE will develop improved methods for estimating population exposure to sea-le
 
 -   Fine-scale population distributions
 -   Demographic characteristics
--   Spatial variations in coastal vulnerability
+-   Spatial variations in coastal vulnerability to sea-level extremes
 -   Future scenarios of sea-level extremes
 
 <!-- ## 2. Understanding climate-induced population movement -->
@@ -46,24 +46,29 @@ PopEE will develop improved methods for estimating population exposure to sea-le
 
 <!-- --- -->
 
-## Research approach
+![](images/WPs.png){fig-align="center"}
 
-The research work packages will focus on:
+<!-- The research work packages will focus on: -->
 
-**Small-area population estimation**\
-Developing improved approaches for estimating populations living in low-elevation coastal zones.
+<!-- **Small-area population estimation**   -->
 
-**Sea-level extreme modelling**\
-Estimating current and future patterns of extreme sea levels under changing climate conditions.
+<!-- Developing improved approaches for estimating populations living in low-elevation coastal zones. -->
 
-**Population exposure assessment**\
-Quantifying present and future exposure of communities to sea level extremes.
+<!-- **Sea-level extreme modelling**   -->
 
-**Internal population movement analysis**\
-Understanding historical population movements from vulnerable coastal areas.
+<!-- Estimating current and future patterns of extreme sea levels under changing climate conditions. -->
 
-**Future population movement scenarios**\
-Developing scenarios of potential climate-related population redistribution.
+<!-- **Population exposure assessment**   -->
+
+<!-- Quantifying present and future exposure of communities to sea level extremes.  -->
+
+<!-- **Internal population movement analysis**   -->
+
+<!-- Understanding historical population movements from vulnerable coastal areas. -->
+
+<!-- **Future population movement scenarios**   -->
+
+<!-- Developing scenarios of potential climate-related population redistribution. -->
 
 ## Project Team
 
