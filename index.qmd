@@ -1,0 +1,27 @@
+---
+title: "PopEE: Population Exposure to Extreme Sea Levels"
+format:
+  html:
+    theme: flatly
+    toc: true
+    toc-location: left
+    link-external-icon: true
+    link-external-newwindow: true
+    css: styles.css
+    page-layout: full
+    include-after-body: footer.html
+---
+
+**PopEE** is an EPA funded project that aims to enhance resilience, protect vulnerable populations, and promote sustainable development through statistical analysis of population exposure to ESLs and population movement complexities. Insights gained will inform practical climate adaptation plans as well as future research in this area, with a focus on developing data and resources.
+
+## Team
+
+List collaborators.
+
+## Publications
+
+Coming soon.
+
+## Grant Acknowledgement
+
+“This project is funded under the EPA Research Programme 2021-2030. The EPA Research Programme is a Government of Ireland initiative funded by the Department of Energy, Climate and the Environment.”
