@@ -11,11 +11,122 @@ format:
     page-layout: full
 ---
 
-**PopEE** is an EPA funded project that aims to enhance resilience, protect vulnerable populations, and promote sustainable development through statistical analysis of population exposure to ESLs and population movement complexities. Insights gained will inform practical climate adaptation plans as well as future research in this area, with a focus on developing data and resources.
+Coastal communities are increasingly exposed to the impacts of climate change, including rising sea levels and more frequent extreme sea level (ESL) events. Understanding who is exposed, where vulnerable populations are located, and how communities may respond through future population movements is essential for effective climate adaptation planning.
 
-## Team
+**PopEE** will bring together cutting-edge approaches in small-area population estimation, extreme sea level modelling, and population movement analysis to investigate how extreme sea levels may affect populations living in Ireland's low-elevation coastal zones (LECZ).
 
-List collaborators.
+The project will provide new insights into **population exposure to sea level rise and extremes**.
+
+
+## Project aims
+
+The overall aim of PopEE is to develop improved evidence for decision-making around coastal vulnerability, climate adaptation, and future population change.
+
+Current assessments of coastal risk often lack the spatial and demographic detail needed to understand how different populations may be affected.
+
+PopEE will develop improved methods for estimating population exposure to sea-level extremes at small-area levels, incorporating:
+
+- Fine-scale population distributions
+- Demographic characteristics
+- Spatial variations in coastal vulnerability
+- Future scenarios of sea-level extremes
+
+
+<!-- ## 2. Understanding climate-induced population movement -->
+
+<!-- Climate impacts may influence where people live, where they move, and how communities change over time. -->
+
+<!-- PopEE will examine internal migration patterns within Ireland to understand: -->
+
+<!-- - Existing drivers and trends in population movement -->
+<!-- - Links between coastal vulnerability and migration patterns -->
+<!-- - Potential future movements under scenarios of increasing sea-level risk -->
+
+<!-- This will help identify both areas at risk of population displacement and locations that may need to accommodate future population change. -->
+
+<!-- --- -->
+
+## Research approach
+
+The research work packages will focus on:
+
+**Small-area population estimation**  
+Developing improved approaches for estimating populations living in low-elevation coastal zones.
+
+**Sea-level extreme modelling**  
+Estimating current and future patterns of extreme sea levels under changing climate conditions.
+
+**Population exposure assessment**  
+Quantifying present and future exposure of communities to sea level extremes. 
+
+**Internal population movement analysis**  
+Understanding historical population movements from vulnerable coastal areas.
+
+**Future population movement scenarios**  
+Developing scenarios of potential climate-related population redistribution.
+
+
+## Project Team
+
+PopEE brings together expertise in sea level modelling, climate impacts, coastal hazards, and population and migration research.
+
+::: {.columns}
+
+::: {.column width="20%"}
+
+![](images/NiamhC.jpg){fig-align="center"}
+
+**Niamh Cahill**
+
+PI / Maynooth University
+
+:::
+
+
+::: {.column width="20%"}
+
+![](images/NiamhM.png){fig-align="center"}
+
+**Niamh Mimnagh**
+
+Senior Postdoc/Maynooth University
+
+:::
+
+
+::: {.column width="20%"}
+
+![](images/Sumayya.jpg){fig-align="center"}
+
+**Sumayya Ali**
+
+PhD Researcher/Maynooth University
+
+:::
+
+
+::: {.column width="20%"}
+
+![](images/Gerard.jpg){fig-align="center"}
+
+**Gerard McCarthy**
+
+Co-PI / Maynooth University
+
+:::
+
+
+::: {.column width="20%"}
+
+![](images/Monica.jpg){fig-align="center"}
+
+**Monica Alexander**
+
+Co-PI / University of Toronto
+
+:::
+
+:::
 
 ## Publications
 
