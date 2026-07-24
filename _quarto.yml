@@ -8,8 +8,10 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-      - comms.qmd
+      - href: about.qmd
+        text: Interactive Tools
+      - href: comms.qmd
+        text: Communication
 
 format:
   html:
